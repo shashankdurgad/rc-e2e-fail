@@ -48,6 +48,7 @@ def _joint_pos(obs: dict[str, Any]) -> list[float]:
 
 class ExamplePolicy(Policy):
     def load(self) -> None:
+        raise RuntimeError("E2E test: deliberate failure in load()")
         from safetensors.torch import load_file  # provided by the image
 
         path = weights_dir() / WEIGHTS_FILE
