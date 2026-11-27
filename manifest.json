@@ -1,4 +1,4 @@
 {
   "contract": "v0",
-  "entry_point": "policy.example:ExamplePolicy"
+  "entry_point": "policy.missing:NoSuchPolicy"
 }
