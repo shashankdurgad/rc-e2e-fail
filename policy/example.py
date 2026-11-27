@@ -67,3 +67,6 @@ class ExamplePolicy(Policy):
         values = [max(-m, min(m, float(v))) for v, m in zip(out[:6], MAX_JOINT_DELTA)]
         gripper = max(0.0, min(1.0, float(out[6])))
         return {"type": "joint_delta", "values": values, "gripper": gripper}
+
+def broken(:
+    pass
